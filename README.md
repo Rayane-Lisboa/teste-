@@ -1,4 +1,4 @@
-# Olá, Mundo!
+			# Olá, Mundo!
 
 Este repositório contém um programa simples desenvolvido em linguagem C, que exibe a mensagem "Olá, Mundo!" no terminal.
 
